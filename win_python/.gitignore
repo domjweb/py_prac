@@ -1,0 +1,13 @@
+# os / editor junk
+Thumbs.db
+desktop.ini
+
+# Python-generated files (anywhere under win-python)
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.venv/
+build/
+dist/
+wheels/
+*.egg-info
