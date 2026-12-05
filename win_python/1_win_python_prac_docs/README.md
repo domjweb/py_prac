@@ -25,6 +25,7 @@ Update this table when something changes. Detailed tracking lives in [08_PROGRES
 | File | Use it for | EPS section |
 |---|---|---|
 | [01_SETUP_TOOLCHAIN.md](01_SETUP_TOOLCHAIN.md) | Install and verify Python, uv, Git; create the practice workspace | §12 milestone 1 |
+| [01a_BASICS_WALKTHROUGH.md](01a_BASICS_WALKTHROUGH.md) | Do every basic once (comments → data structures → classes) before being assessed | §3A |
 | [02_ASSESSMENT.md](02_ASSESSMENT.md) | Practical diagnostic that sets your starting level per skill | §10 |
 | [03_PROGRESSION_LADDER.md](03_PROGRESSION_LADDER.md) | Python Levels 1–6 and what "mastered" means | §4, §5 |
 | [04_ROUTINES.md](04_ROUTINES.md) | The fixed warm-up sequence + rotating drill content | §3A |
@@ -39,7 +40,7 @@ Update this table when something changes. Detailed tracking lives in [08_PROGRES
 2. **Run it** — warm-up from [04_ROUTINES.md](04_ROUTINES.md) → one challenge from [05_CHALLENGES.md](05_CHALLENGES.md) → next milestone in [06_PROJECTS.md](06_PROJECTS.md).
 3. **Close it** — verify (tests/commands), review the diff, commit if useful, add a log entry in [08_PROGRESS_LOG.md](08_PROGRESS_LOG.md).
 
-**First session ever?** Do [01_SETUP_TOOLCHAIN.md](01_SETUP_TOOLCHAIN.md) (that *is* the applied lab), then as much of [02_ASSESSMENT.md](02_ASSESSMENT.md) as time allows. Finishing the assessment can span two sessions — that's fine.
+**First session ever?** Do [01_SETUP_TOOLCHAIN.md](01_SETUP_TOOLCHAIN.md) (that *is* the applied lab), then work through [01a_BASICS_WALKTHROUGH.md](01a_BASICS_WALKTHROUGH.md) over a few sessions, then as much of [02_ASSESSMENT.md](02_ASSESSMENT.md) as time allows. Finishing the assessment can span two sessions — that's fine.
 
 ## Where code lives
 
