@@ -2,8 +2,8 @@
 
 ### B01 · Comments, print, running a file
 - [x] Write a single-line comment and a comment at the end of a line of code
-- [ ] Write a docstring (triple-quoted string) at the top of the file describing what it does
-- [ ] `print` a string, a number, and an empty line
+- [x] Write a docstring (triple-quoted string) at the top of the file describing what it does
+- [x] `print` a string, a number, and an empty line
 - [ ] `print` several values in one call, then change the separator with `sep=` and the line ending with `end=`
 - [ ] Comment out a line so it doesn't run, then run the file to confirm
 
