@@ -20,3 +20,6 @@ print("\n")
 
 # multiple values printed in one call, with the separator and ending params set
 print("This is a string, followed by a number, followed by a bool", f" {8}", f" {True}", sep=",", end="\n")
+
+# this line will be commented out and then commented in, it will also have an error so I can try the debugging
+# print("This is not going to print due to the typo in the print command. Once I remove the comment and debug, it will print.")
