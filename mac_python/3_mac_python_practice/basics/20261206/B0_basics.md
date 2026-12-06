@@ -4,7 +4,7 @@
 - [x] Write a single-line comment and a comment at the end of a line of code
 - [x] Write a docstring (triple-quoted string) at the top of the file describing what it does
 - [x] `print` a string, a number, and an empty line
-- [ ] `print` several values in one call, then change the separator with `sep=` and the line ending with `end=`
+- [x] `print` several values in one call, then change the separator with `sep=` and the line ending with `end=`
 - [ ] Comment out a line so it doesn't run, then run the file to confirm
 
 ### B02 · Variables and numbers
